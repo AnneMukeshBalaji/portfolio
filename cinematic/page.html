@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#030304">
+<title>Anne Mukesh Balaji — Personal Portfolio</title>
+<meta name="description" content="Anne Mukesh Balaji, aspiring AI engineer in Vijayawada. Projects in machine learning and full-stack development, experience and contact information.">
+<!-- styles -->
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18M5 14l7 7 7-7"/></symbol>
+ <symbol id="save" viewBox="0 0 24 24"><path d="M12 2v13M7 10l5 5 5-5M4 16v5h16v-5"/></symbol>
+</svg>
+<a class="skip" href="#work">Skip to projects</a>
+<div class="light" aria-hidden="true"></div>
+<div id="opening" hidden>
+ <div class="orbit" aria-hidden="true"></div><div class="title-roll" aria-hidden="true"></div>
+ <button id="skip">Skip intro <svg aria-hidden="true"><use href="#out"/></svg></button>
+</div>
+<header>
+ <div class="bar">
+  <a class="mark" href="#home" aria-label="Anne Mukesh Balaji, home">AMB<span>.</span></a>
+  <nav aria-label="Portfolio" id="nav">
+   <a href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#play" hidden>Play</a><a href="#contact">Contact</a>
+   <span class="indicator" aria-hidden="true"></span>
+  </nav>
+  <button class="motion" type="button" aria-label="Pause motion" title="Pause motion" hidden>
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M7 4l12 8-12 8Z"/></svg>
+  </button>
+  <button class="menu" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+ </div><div class="progress"></div>
+</header>
+<main>
+ <section id="home" aria-label="Introduction">
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="hero container">
+   <div class="identity">
+    <h1 aria-label="Anne Mukesh Balaji"><span>Anne Mukesh</span> <span>Balaji<span class="dot">.</span></span></h1>
+    <div class="portrait"><img fetchpriority="high" src="@asset:mukesh.jpg@" width="720" height="720" alt="Portrait of Anne Mukesh Balaji"></div>
+   </div>
+   <svg class="poster" aria-hidden="true" viewBox="0 0 1000 154"><defs><linearGradient id="foil" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#f6f7ff"/><stop offset=".8" stop-color="#b9bed2"/><stop offset="1" stop-color="#808ba7"/></linearGradient></defs><text x="-8" y="143" textLength="1007" lengthAdjust="spacingAndGlyphs" fill="url(#foil)">PORTFOLIO</text></svg>
+   <div class="info"><p class="role"><span class="sr">Aspiring AI Engineer</span><span aria-hidden="true" data-typing>Aspiring AI Engineer</span></p>
+    <div class="links">
+     <a class="cv" href="@asset:resume.pdf@" download="Anne_Mukesh_Balaji_AI_Engineer.pdf">Résumé <svg aria-hidden="true"><use href="#save"/></svg></a>
+     <a href="https://www.linkedin.com/in/mukesh-balaji-anne-152143325" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+     <a href="https://github.com/AnneMukeshBalaji" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+   </div>
+  </div>
+  <div class="base container"><a class="explore" href="#about"><svg aria-hidden="true"><use href="#down"/></svg> Scroll to explore</a>
+   <button class="replay" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 1 1 1 5M4 5v6h6"/></svg>Replay intro</button></div>
+ </section>
+ <section id="about" class="block">
+  <div class="container about-head"><h2>Intro<span class="dot">.</span></h2>
+   <p class="summary">I’m an aspiring AI engineer and a final-year computer science student in Vijayawada, India. I train and test machine learning models in Python. My goal is to build AI tools that people can use in their everyday work.</p>
+  </div>
+  <div class="container stack" role="group" aria-label="Technical skills">
+   <p>Python, pandas, NumPy, scikit-learn, SQL, Power&nbsp;BI, Matplotlib, Seaborn</p>
+   <p>Java, React, Spring&nbsp;Boot, WebSockets, JavaScript, Flask, SQLAlchemy, SQLite</p>
+  </div>
+  <div class="container skills">
+   <h2 data-reveal>What I do</h2>
+   <details><summary>Machine learning</summary><p>I train classifiers and inspect individual mistakes with confusion matrices. That tells me more than the accuracy score alone.</p></details>
+   <details><summary>Full-stack development</summary><p>I connect React interfaces to backend APIs and use WebSockets to update chat messages and online status in real time.</p></details>
+   <details><summary>Data analysis</summary><p>I clean records with pandas, explore patterns in sales data and use charts to compare variables before modelling.</p></details>
+  </div>
+ </section>
+ <section id="work" class="container block" aria-labelledby="work-title">
+  <h2 id="work-title" data-reveal>Projects</h2>
+  <article class="project" data-reveal>
+   <div class="art"><img src="@asset:neochat.svg@" alt="" width="800" height="460"></div>
+   <div><h3>NeoChat</h3><p>I built real-time messaging and tracked each message from pending to delivered to read, so senders know what happened after they hit send.</p>
+   <p class="tools">Spring Boot, React, WebSocket/STOMP</p>
+   <a class="source" href="https://github.com/AnneMukeshBalaji/chatApplication" target="_blank" rel="noopener noreferrer" aria-label="View NeoChat on GitHub">View on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+  </article>
+  <article class="project" data-reveal>
+   <div class="art"><img src="@asset:attendance.svg@" alt="" width="800" height="460"></div>
+   <div><h3>Attendance &amp; leave tracking</h3><p>On a five-person team, I built the admin module. It lets staff assign trainers and move learners between batches without losing their enrollment history.</p>
+   <p class="tools">Flask, SQLAlchemy, SQLite</p>
+   <a class="source" href="https://github.com/AnneMukeshBalaji/calibo/tree/main/Software_Design" target="_blank" rel="noopener noreferrer" aria-label="View attendance and leave tracking on GitHub">View on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+  </article>
+  <article class="project" data-reveal>
+   <div class="art"><img src="@asset:tree.svg@" alt="" width="800" height="460"></div>
+   <div><h3>Decision tree evaluation</h3><p>A decision tree got 107 of 114 predictions right in one test run. I used a confusion matrix to see which classes the model confused in the seven errors.</p>
+   <p class="tools">Python, scikit-learn</p>
+   <a class="source" href="https://github.com/AnneMukeshBalaji/calibo/blob/main/ML/practise/03_confusion_matrix.py" target="_blank" rel="noopener noreferrer" aria-label="View decision tree evaluation on GitHub">View on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+  </article>
+ </section>
+ <section class="container block story" id="experience" aria-label="Experience and education">
+  <div class="entry" data-reveal><h2>Experience</h2><div><h3>Blackbucks Education</h3><p class="position">Java Full Stack Engineer Intern</p><p class="dates">May – July 2026</p><p>I worked on sign-in, online presence and message delivery for NeoChat using JWT and WebSockets.</p></div></div>
+  <div class="entry" data-reveal><h2>Education</h2><div><h3>Dhanekula Institute of Engineering &amp; Technology</h3><p class="position">B.Tech in Computer Science &amp; Engineering</p><p class="dates">Expected May 2027</p><p>Alongside my degree, I’m studying data pipelines and machine learning at Calibo AI Academy.</p></div></div>
+ </section>
+ <section class="container block" id="play" hidden aria-labelledby="game-title">
+  <h2 id="game-title">Break the code<span class="dot">.</span></h2>
+  <p id="guide">Clear the letters. Move the paddle with your mouse, touch or arrow keys.</p>
+  <div class="arena">
+   <div class="hud"><span id="points">Score 0</span><span id="result" role="status">Ready</span><span id="lives">3 lives</span></div>
+   <canvas id="board" width="900" height="480" tabindex="0" aria-label="Letter breaker. Press Space to play or pause." aria-describedby="guide"></canvas>
+   <div class="controls"><button id="launch">Play game</button><button id="reset">Reset</button></div>
+  </div>
+ </section>
+</main>
+<footer id="contact" class="block"><div class="container">
+ <div class="connect" data-reveal><h2>Let’s<br><i>talk.</i></h2>
+ <div><a class="email" href="mailto:annemukeshbalaji0139803@gmail.com">annemukeshbalaji0139803@gmail.com <svg aria-hidden="true"><use href="#out"/></svg></a>
+ <div class="links"><button id="copy" hidden>Copy email</button><a href="https://www.linkedin.com/in/mukesh-balaji-anne-152143325" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+     <a href="https://github.com/AnneMukeshBalaji" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div><span class="sr" id="feedback" role="status"></span></div></div>
+ <div class="end"><span>Vijayawada, India</span><a href="#home">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+</div></footer>
+<!-- behavior -->
+<!-- font license -->
+</body></html>

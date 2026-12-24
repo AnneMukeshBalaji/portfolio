@@ -1,0 +1,13 @@
+.env
+.env.*
+*.key
+*.pem
+*.db
+*.sqlite*
+__pycache__/
+.venv/
+node_modules/
+*.html.building
+.DS_Store
+/review/
+/todo.md
